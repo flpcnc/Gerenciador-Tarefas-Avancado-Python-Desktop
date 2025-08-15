@@ -1,0 +1,21 @@
+# PyCharm
+.idea/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and config (locally generated)
+tarefas_v3.db
+config.json
+
+# System files
+.DS_Store
+Thumbs.db
